@@ -6,7 +6,7 @@ Ce projet a pour but de faire un code capable de faire les 4 opérations de base
 ### Explication code
 1.Dans le code je commence par déclarer trois variables:
 
-**valeur=float(input()) **
+**valeur=float(input())**
 
 **valeur2=float(input())**
 
